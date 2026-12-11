@@ -1,3 +1,4 @@
-# Preview build. The production build allows indexing.
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://liranraz.co.il/sitemap.xml
