@@ -18,7 +18,7 @@ def EN(c):
     media_teaser = "".join(f'<li class="card"><a href="/en/media/"><p class="tag">{E(m["outlet_en"])}</p><h3>{E(m["title_en"])}</h3><p class="meta">{E(m["date_en"])}</p></a></li>' for m in MEDIA[:3])
     body = f'''<section class="hero">{c["field_svg"]()}
 <div class="wrap hero-in"><div>
-<p class="eyebrow">PhD in Environmental Science · CEO, Razore Engineering &amp; Vital-Harari group</p>
+<p class="eyebrow">Doctorate (2026), Natural and Environmental Sciences · CEO, Razore Engineering &amp; Vital-Harari group</p>
 <h1>Dr. Liran Raz</h1>
 <p class="lead">Environmental scientist and engineer advising developers, public authorities and courts in Israel on non-ionizing radiation (EMF), noise and acoustics, green building and environmental compliance. The goal is simple: projects that get built, and places that are good to live and work in.</p>
 <div class="cta"><a class="btn primary" href="/en/contact/">Get in touch</a><a class="btn ghost" href="/en/expertise/">Areas of expertise</a></div>
@@ -26,7 +26,7 @@ def EN(c):
 <figure class="portrait"><img src="/assets/img/liran-410.webp" srcset="/assets/img/liran-280.webp 280w, /assets/img/liran-410.webp 410w" sizes="(max-width: 820px) 300px, 380px" width="410" height="512" alt="Dr. Liran Raz" fetchpriority="high"></figure>
 </div></section>
 <section class="section"><div class="wrap"><ul class="facts" role="list">
-<li><strong>PhD, Environmental Science</strong><span>Doctoral research on exposure to extremely low frequency (ELF) magnetic fields</span></li>
+<li><strong>Doctorate (2026), Natural and Environmental Sciences</strong><span>Doctoral research on exposure to extremely low frequency (ELF) magnetic fields</span></li>
 <li><strong>ELF and RF permits</strong><span>Israeli Ministry of Environmental Protection, nos. 3000-01-4 and 3000-02-5</span></li>
 <li><strong>{len(c["PUBS"])} peer-reviewed papers</strong><span>Sustainability (MDPI), 2022 to 2026</span></li>
 <li><strong>{len(c["arts"])} professional articles</strong><span>In Hebrew, on EMF, noise, green building and the environment</span></li>
@@ -44,21 +44,21 @@ def EN(c):
 {cta()}'''
     ld = [c["person_ld"]("en"), c["org_ld"](), {"@type": "ProfilePage", "url": canon("/en/"), "name": "Dr. Liran Raz", "inLanguage": "en", "mainEntity": {"@id": PERSON_ID}, "dateModified": c["TODAY"]}]
     page("/en/", "en", "Dr. Liran Raz | Environmental scientist, EMF and acoustics expert, Israel",
-         "Dr. Liran Raz, PhD in environmental science and CEO of Razore Engineering & Consulting, Israel: expert in non-ionizing radiation (ELF/RF), acoustics, green building SI 5281, energy rating and environmental surveys.",
+         "Dr. Liran Raz, doctorate (2026) in natural and environmental sciences, CEO of Razore Engineering & Consulting, Israel: expert in non-ionizing radiation (ELF/RF), acoustics, green building SI 5281, energy rating and environmental surveys.",
          body, alt="/", ld=ld, og_type="profile")
 
     # ABOUT
     body = f'''<header class="phead"><div class="wrap split"><div><p class="eyebrow">About</p><h1>Dr. Liran Raz</h1>
-<p class="lead">PhD in environmental science, engineer and entrepreneur. CEO of Razore Engineering &amp; Consulting Ltd. and the Vital-Harari group.</p></div>
+<p class="lead">Doctorate (2026) in natural and environmental sciences, engineer and entrepreneur. CEO of Razore Engineering &amp; Consulting Ltd. and the Vital-Harari group.</p></div>
 <figure class="portrait"><img src="/assets/img/liran-410.webp" width="410" height="512" alt="Dr. Liran Raz"></figure></div></header>
 <section class="section"><div class="wrap narrow prose">
 <h2>Summary</h2>
-<p>Dr. Liran Raz (full name Liran Shmuel Yair Raz Steinkrycer) holds a PhD in environmental science from the University of Haifa. His doctoral research dealt with exposure to extremely low frequency (ELF) magnetic fields, and in particular with the gap between measured and perceived exposure.</p>
+<p>Dr. Liran Raz (full name Liran Shmuel Yair Raz Steinkrycer) holds a doctorate in natural and environmental sciences, awarded in 2026 after 14 years of in-depth research in environment and sustainability. His doctoral research, carried out at the University of Haifa's Department of Natural Resources and Environmental Management, dealt with exposure to extremely low frequency (ELF) magnetic fields, and in particular with the gap between measured and perceived exposure.</p>
 <p>He began his career in the Israeli Air Force technological reserve programme, moved on to RF and microwave engineering in industry, and founded Razore Engineering &amp; Consulting in the early 2000s. Today he leads Razore and the Vital-Harari group, which bring together consulting in EMF, acoustics, green building, energy rating, microclimate, hydrology and environmental planning.</p>
 <h2>Education and knowledge sharing</h2>
 <p>He served as lecturer and senior instructor in the Ministry of Environmental Protection's radiation surveyor course, co-developed an engineers' training programme in radiation measurement with the Ministry, and created "Living in peace with technology", an educational programme for schools.</p>
 <h2>Education</h2>
-<ul class="tl" role="list"><li><span class="yr">PhD</span>Environmental science, University of Haifa, Department of Natural Resources and Environmental Management.</li>
+<ul class="tl" role="list"><li><span class="yr">2026</span>Doctorate, natural and environmental sciences. Doctoral research at the University of Haifa, Department of Natural Resources and Environmental Management, on exposure to ELF magnetic fields.</li>
 <li><span class="yr">2011</span>MBA, Ariel University Center.</li><li><span class="yr">2009</span>B.Sc. Industrial Engineering and Management, Ariel University Center.</li>
 <li><span class="yr">1997</span>Practical engineer, electronics and computers, Hermelin College of Engineering, Netanya.</li></ul>
 <h2>Career</h2>
@@ -73,7 +73,7 @@ def EN(c):
 <ul><li>{src("orcid", "ORCID 0000-0003-3894-1781")}</li><li>{src("cris", "University of Haifa research profile")}</li><li>{src("sciprofiles", "SciProfiles")}</li><li><a href="https://www.scilit.com/scholars/20361965" rel="noopener">Scilit</a></li></ul>
 </div></section>{cta()}'''
     page("/en/about/", "en", "About Dr. Liran Raz: biography, education and career",
-         "Biography of Dr. Liran Raz, PhD in environmental science (University of Haifa), CEO of Razore Engineering & Consulting: education, career, measurement permits and research profiles.",
+         "Biography of Dr. Liran Raz, doctorate (2026) in natural and environmental sciences, CEO of Razore Engineering & Consulting: education, career, measurement permits and research profiles.",
          body, alt="/about/", ld=[c["person_ld"]("en"), {"@type": "ProfilePage", "url": canon("/en/about/"), "mainEntity": {"@id": PERSON_ID}, "inLanguage": "en"}],
          crumbs=[("/en/", "Home"), ("/en/about/", "About")], og_type="profile")
 
@@ -107,7 +107,9 @@ def EN(c):
 <p class="lead">How does exposure to electromagnetic fields look in real life, in the office, on the train and in the neighbourhood, and how does it relate to how people feel and to their quality of life?</p></div></header>
 <section class="section"><div class="wrap narrow"><h2>Peer-reviewed papers</h2>{c["pub_list"]("en")}</div></section>
 <section class="section alt"><div class="wrap narrow prose">
-<h2>University of Haifa thesis</h2>
+<h2>Doctorate</h2>
+<p>Doctorate (2026), natural and environmental sciences, awarded after 14 years of in-depth research in environment and sustainability. The doctoral research dealt with exposure to extremely low frequency (ELF) magnetic fields.</p>
+<h2>University of Haifa research thesis (2017)</h2>
 <p><a href="https://books.google.com/books/about/Elf_MF_Exposure_Actual_and_Perceived_and.html?id=dcfO0QEACAAJ" rel="noopener">ELF-MF Exposure, Actual and Perceived, and Non-Specific Health Symptoms Among Employees in a Large Office Building in Tel Aviv, Israel</a>. University of Haifa, Department of Natural Resources and Environmental Management, 2017.</p>
 <h2>Conference presentations</h2><ul>{pres}</ul>
 <h2>Published measurement reports</h2><ul>{reports}</ul>
