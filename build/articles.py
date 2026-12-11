@@ -39,6 +39,7 @@ def inline(t):
     """Escape and convert inline markdown (links, bold, bare URLs)."""
     for a, b in URL_FIX.items():
         t = t.replace(a, b)
+    t = t.replace("https://liranraz99-netizen.github.io/razore-vital-harari/", "https://vital-harari.co.il/")
     out, pos = [], 0
     for m in re.finditer(r'\[([^\]]+)\]\((https?://(?:[^()\s]|\([^()\s]*\))+)\)|\*\*([^*]+)\*\*|(https?://[^\s)<>]+)', t):
         out.append(html.escape(t[pos:m.start()], quote=False))

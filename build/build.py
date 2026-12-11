@@ -393,6 +393,8 @@ def build():
     seo_files(arts)
     shutil.copy(OUT / "assets/img/favicon.ico", OUT / "favicon.ico")
     (OUT / ".nojekyll").write_text("")
+    if PROD:
+        (OUT / "CNAME").write_text("liranraz.co.il\n")
     print("pages:", len(PAGES), "articles:", len(arts))
 
 
