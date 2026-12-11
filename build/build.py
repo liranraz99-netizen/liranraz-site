@@ -202,6 +202,7 @@ def page(path, lang, title, desc, body, alt=None, ld=None, crumbs=None, og_type=
 <html lang="{lang}" dir="{dirn}" class="no-js">
 <head>
 <meta charset="utf-8">
+{'@@BASE@@' + chr(10) if path == "/404.html" else ""}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://formsubmit.co; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
@@ -223,7 +224,7 @@ def page(path, lang, title, desc, body, alt=None, ld=None, crumbs=None, og_type=
 <link rel="stylesheet" href="/assets/css/site.css?v={VER}">
 <noscript><link rel="stylesheet" href="/assets/css/nojs.css?v={VER}"></noscript>
 <link rel="alternate" type="application/rss+xml" title="מאמרים, ד״ר לירן רז" href="/feed.xml">
-{'@@BASE@@' + chr(10) if path == "/404.html" else ""}{extra_head}<script type="application/ld+json">{ldj}</script>
+{extra_head}<script type="application/ld+json">{ldj}</script>
 </head>
 <body class="{body_cls}">
 {header(lang, path, alt)}
