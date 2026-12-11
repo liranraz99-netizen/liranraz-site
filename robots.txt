@@ -1,0 +1,3 @@
+# Preview build. The production build allows indexing.
+User-agent: *
+Disallow: /
