@@ -83,3 +83,9 @@
       .then(function () { b.disabled = false; });
   });
 })();
+
+/* qa:video facade */
+(function(){document.querySelectorAll('.yt-facade').forEach(function(w){var b=w.querySelector('.yt-play');if(!b)return;b.addEventListener('click',function(){var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+w.getAttribute('data-yt')+'?autoplay=1&rel=0';f.title=w.getAttribute('data-title')||'סרטון';f.allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';f.setAttribute('allowfullscreen','');f.setAttribute('referrerpolicy','strict-origin-when-cross-origin');w.innerHTML='';w.appendChild(f);f.focus();});});})();
+
+/* qa:mobile-cta */
+(function(){if(document.querySelector('.qa-mbar'))return;var en=(document.documentElement.lang||'').indexOf('en')===0;var n=document.createElement('nav');n.className='qa-mbar';n.setAttribute('aria-label',en?'Quick contact':'יצירת קשר מהירה');n.innerHTML='<a class="qa-mbar-main" href="tel:+97236022210"><span>'+(en?'Call':'חיוג')+'</span>&nbsp;<span dir="ltr">03-6022210</span></a><a href="'+(en?'/en/contact/':'/contact/')+'">'+(en?'Contact':'השארת פרטים')+'</a>';document.body.appendChild(n);document.body.classList.add('has-qa-mbar');})();
