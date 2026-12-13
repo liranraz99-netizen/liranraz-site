@@ -241,3 +241,5 @@ address{font-style:normal}
 .qa-mbar a.qa-mbar-main{background:#fff;color:#0A1628;border-color:#fff}
 .qa-mbar a:focus-visible{outline:3px solid #fff;outline-offset:2px}
 body.has-qa-mbar{padding-bottom:70px}}
+
+.rz-logo{width:36px!important;height:36px!important;max-width:none!important;flex:none;display:inline-block;vertical-align:middle;margin-inline-end:8px;border-radius:9px}
