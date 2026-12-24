@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="he" dir="rtl" class="no-js">
+<head>
+<meta charset="utf-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src https://formsubmit.co; form-action https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>שיטות מדידה של שדה מגנטי בתדר נמוך: מה למדתי מהשטח</title>
+<meta name="description" content="מאמר מקצועי של ד״ר לירן רז על שיטות מדידה של שדה מגנטי בתדר נמוך: מדידה נקודתית, רשת מדידה, רישום רציף, כיול, ותיעוד שמאפשר לחזור על המדידה.">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="https://liranraz.co.il/articles/elf-measurement-methods/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="שיטות מדידה של שדה מגנטי בתדר נמוך: מה למדתי מהשטח">
+<meta property="og:description" content="מאמר מקצועי של ד״ר לירן רז על שיטות מדידה של שדה מגנטי בתדר נמוך: מדידה נקודתית, רשת מדידה, רישום רציף, כיול, ותיעוד שמאפשר לחזור על המדידה.">
+<meta property="og:url" content="https://liranraz.co.il/articles/elf-measurement-methods/">
+<meta property="og:image" content="https://liranraz.co.il/assets/img/og.png">
+<meta property="og:locale" content="he_IL">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0A1628">
+<link rel="preload" href="../../assets/fonts/heebo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/frl.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/site.css?v=20261212q">
+<noscript><link rel="stylesheet" href="../../assets/css/nojs.css?v=20261212q"></noscript>
+<link rel="alternate" type="application/rss+xml" title="מאמרים, ד״ר לירן רז" href="../../feed.xml">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://liranraz.co.il/#website", "url": "https://liranraz.co.il/", "name": "ד״ר לירן רז", "inLanguage": ["he", "en"], "publisher": {"@id": "https://liranraz.co.il/#person"}}, {"@type": "Person", "@id": "https://liranraz.co.il/#person", "name": "ד״ר לירן רז", "alternateName": ["Liran Shmuel Yair Raz Steinkrycer", "Liran Raz-Steinkrycer", "לירן רז שטיינקריצר", "Dr. Liran Raz"], "honorificPrefix": "Dr.", "jobTitle": "מנכ״ל רזאור הנדסה וייעוץ", "description": "ד״ר (2026) למדעי הטבע והסביבה, מומחה לקרינה בלתי מייננת, אקוסטיקה ובנייה בת קיימא", "url": "https://liranraz.co.il/", "image": "https://liranraz.co.il/assets/img/liran-410.webp", "worksFor": {"@id": "https://liranraz.co.il/#razore"}, "alumniOf": [{"@type": "CollegeOrUniversity", "name": "University of Haifa", "url": "https://www.haifa.ac.il/"}, {"@type": "CollegeOrUniversity", "name": "Ariel University"}], "hasCredential": {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "educationalLevel": "Doctorate", "name": "ד״ר (2026), מדעי הטבע והסביבה", "dateCreated": "2026"}, "knowsAbout": ["Non-ionizing radiation", "ELF magnetic fields", "RF exposure", "Acoustics", "Environmental noise", "Green building SI 5281", "Energy rating SI 5282", "Microclimate", "Urban runoff", "Environmental impact assessment"], "sameAs": ["https://orcid.org/0000-0003-3894-1781", "https://cris.haifa.ac.il/en/persons/liran-shmuel-yair-raz-steinkrycer/", "https://sciprofiles.com/profile/LiranShmuelRazSteinkrycer", "https://www.scilit.com/scholars/20361965"], "identifier": {"@type": "PropertyValue", "propertyID": "ORCID", "value": "0000-0003-3894-1781"}}, {"@type": "Organization", "@id": "https://liranraz.co.il/#razore", "name": "רזאור הנדסה וייעוץ בע״מ", "alternateName": "Razore Engineering & Consulting Ltd.", "url": "https://www.razore.co.il/", "telephone": "+972-3-6022210", "email": "info@razore.co.il", "address": {"@type": "PostalAddress", "streetAddress": "ז׳בוטינסקי 61, ב.ס.ר סיטי C, קומה 23", "addressLocality": "פתח תקווה", "addressCountry": "IL"}, "founder": {"@id": "https://liranraz.co.il/#person"}}]}</script>
+<link rel="icon" href="../../favicon.ico" sizes="48x48"><link rel="icon" href="../../favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../apple-touch-icon.png"><link rel="manifest" href="../../site.webmanifest"><link rel="stylesheet" href="/assets/i18n.css">
+<!--i18n:hl--><!--/i18n:hl-->
+
+
+
+
+
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "headline": "שיטות מדידה של שדה מגנטי בתדר נמוך: מה למדתי מהשטח", "description": "מאמר מקצועי של ד״ר לירן רז על שיטות מדידה של שדה מגנטי בתדר נמוך: מדידה נקודתית, רשת מדידה, רישום רציף, כיול, ותיעוד שמאפשר לחזור על המדידה.", "inLanguage": "he", "datePublished": "2026-12-24", "dateModified": "2026-12-24", "mainEntityOfPage": "https://liranraz.co.il/articles/elf-measurement-methods/", "author": {"@type": "Person", "name": "ד״ר לירן רז", "url": "https://liranraz.co.il/"}, "publisher": {"@type": "Organization", "name": "רזאור הנדסה וייעוץ", "url": "https://liranraz.co.il/", "telephone": "+972-3-6022210"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "דף הבית", "item": "https://liranraz.co.il/"}, {"@type": "ListItem", "position": 2, "name": "שיטות מדידה", "item": "https://liranraz.co.il/articles/elf-measurement-methods/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "מי רשאי לבצע מדידה של שדה מגנטי?", "acceptedAnswer": {"@type": "Answer", "text": "מדידה לצורך דוח רשמי מבוצעת בידי מודד בעל היתר מהמשרד להגנת הסביבה. המשרד מפרסם את דרך קבלת היתר המדידה."}}, {"@type": "Question", "name": "האם מדידה אחת מספיקה?", "acceptedAnswer": {"@type": "Answer", "text": "לפעמים כן, למשל לבדיקה מהירה של מקור ידוע. כשהעומס החשמלי משתנה לאורך היום, מדידה אחת מתארת רק את הרגע שבו בוצעה, ולכן מוסיפים רישום רציף או מדידה חוזרת."}}, {"@type": "Question", "name": "למה חשוב לרשום את העומס בזמן המדידה?", "acceptedAnswer": {"@type": "Answer", "text": "השדה המגנטי תלוי בזרם שעובר בכבלים. בלי נתון על העומס קשה להשוות בין מדידות או להעריך מה יקרה בשעות השיא."}}, {"@type": "Question", "name": "האם המאמר הזה מחליף את הנוהל הרשמי?", "acceptedAnswer": {"@type": "Answer", "text": "לא. המאמר מתאר ניסיון מעשי. השיטה המחייבת מופיעה בנוהל המדידה של המשרד להגנת הסביבה ובהנחיות שהמשרד מפרסם."}}]}]}</script>
+</head>
+<body class="">
+<a class="skip" href="#main">דילוג לתוכן</a>
+<!--i18n:sw--><!--/i18n:sw-->
+<header class="site-header">
+ <div class="wrap hdr">
+  <a class="brand" href="../../"><img class="rz-logo" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCIgY29sb3I9IiMwRjE3MkEiPjxyZWN0IHdpZHRoPSI2NCIgaGVpZ2h0PSI2NCIgcng9IjE0IiBmaWxsPSIjMEYxNzJBIi8+PHBhdGggZD0iTTE0IDEydjQwaDE2TTM2IDUyVjEyaDhhMTAgMTAgMCAwIDEgMCAyMGgtOE00NCAzMmwxMCAyMCIgc3Ryb2tlPSIjZmZmIiBmaWxsPSJub25lIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS13aWR0aD0iNiIvPjwvc3ZnPg==" alt="לוגו לירן רז" width="36" height="36"><span class="brand-name">ד״ר לירן רז</span><span class="brand-sub">מדעי הסביבה · קרינה · אקוסטיקה · קיימות</span></a>
+  <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">תפריט</button>
+  <nav id="site-nav" class="site-nav" aria-label="ראשי">
+   <ul><li><a href="../../about/">על ד״ר רז</a></li><li><a href="../../expertise/">תחומי מומחיות</a></li><li><a href="../../expert-witness/">חוות דעת מומחה</a></li><li><a href="../../research/">מחקר</a></li><li><a href="../../articles/" aria-current="page">מאמרים</a></li><li><a href="../../media/">בתקשורת</a></li><li><a href="../../contact/">צור קשר</a></li></ul><a class="lang" href="/en/" hreflang="en" lang="en">English</a>
+  </nav>
+ </div>
+</header>
+<nav class="crumbs wrap" aria-label="פירורי לחם"><ol><li><a href="../../">דף הבית</a></li><li><a href="../../articles/">מאמרים</a></li><li aria-current="page">שדה מגנטי במשרדים</li></ol></nav>
+<main id="main" tabindex="-1">
+<article class="wrap section">
+<header class="art-head"><p class="eyebrow"><a href="../../articles/#cat-radiation">קרינה · מאמר מקצועי</a></p><h1>שיטות מדידה של שדה מגנטי בתדר נמוך: מה למדתי מהשטח</h1>
+<p class="lead">שתי מדידות באותו חדר יכולות לתת תוצאות שונות, וזה לא תמיד בגלל המכשיר. ההבדל נמצא בדרך כלל בשיטה, בשעה ובתיעוד.</p>
+<div class="byline"><img src="../../assets/img/liran-280.webp" width="52" height="52" alt="" loading="lazy"><p>מאת <a href="../../about/"><strong>ד״ר לירן רז</strong></a><br><time datetime="2026-12-24">24 בדצמבר 2026</time> · 5 דקות קריאה</p></div>
+</header>
+<div class="art-layout">
+<div class="prose">
+<h2 id="why">למה השיטה חשובה יותר מהמכשיר</h2>
+<p>אחרי שנים של סקרים בבנייני מגורים, במשרדים ובמבני חינוך, הלקח המרכזי שלי פשוט: איכות המדידה נקבעת בעיקר בתכנון שלה. מכשיר מכויל הוא תנאי הכרחי, אבל הוא לא עונה על השאלות החשובות. איפה מודדים, באיזה גובה, באיזו שעה, ומה היה העומס החשמלי באותו רגע.</p>
+<p>השדה המגנטי בתדר נמוך נוצר מזרם חשמלי. כשהזרם משתנה, גם השדה משתנה. לכן מדידה בבוקר של יום שישי בבניין משרדים ריק תיתן תמונה שונה מאוד ממדידה בצהרי יום עבודה. זה לא אומר שאחת מהן שגויה. זה אומר שצריך לדעת מה כל אחת מתארת.</p>
+
+<h2 id="sources">נקודת המוצא: הנוהל הרשמי</h2>
+<p>המשרד להגנת הסביבה מפרסם <a href="https://www.gov.il/BlobFolder/policy/non_ionizing_radiation_procedures_and_guidelines/he/radiation_non_ionizing_ELF_frequenct_measuring_instructions.pdf" rel="noopener">נוהל למדידת שדה מגנטי בתדר נמוך</a>, ובנפרד <a href="https://www.gov.il/BlobFolder/policy/non_ionizing_radiation_procedures_and_guidelines/he/radiation_non_ionizing_schools_elf_measuring_instructions.pdf" rel="noopener">הנחיות למדידה במוסדות חינוך</a>. את כלל ההנחיות אפשר למצוא ב<a href="https://www.gov.il/he/departments/policies/non_ionizing_radiation_procedures_and_guidelines" rel="noopener">עמוד הנהלים וההנחיות של תחום הקרינה הבלתי מייננת</a>. כל סקר שאני מתכנן מתחיל בנוהל, ורק אחר כך מתאים אותו למבנה.</p>
+
+<h2 id="spot">מדידה נקודתית</h2>
+<p>זו השיטה הבסיסית: מודדים בנקודות שנבחרו מראש, בדרך כלל בגובה שבו אנשים נמצאים בפועל, ליד מקורות ידועים ובמקומות שבהם שוהים לאורך זמן. היתרון הוא מהירות. החיסרון הוא שהתוצאה תלויה מאוד בבחירת הנקודות. אם לא מיפינו קודם את המקורות, כמו חדר חשמל, לוח קומתי, פיר כבלים או קו מתח שעובר ברחוב, קל להחמיץ דווקא את המקום שבו השדה גבוה יותר.</p>
+<p>לכן לפני כל מדידה נקודתית אני מבקש תוכנית חשמל ותוכנית קומה, ועושה סיור קצר בלי מכשיר. הסיור הזה חוסך הרבה מדידות מיותרות.</p>
+
+<h2 id="grid">רשת מדידה</h2>
+<p>כשהשאלה היא איך השדה מתפזר בחדר, ולא רק מה הערך ליד המקור, משתמשים ברשת: נקודות במרווחים קבועים על פני כל השטח. רשת מתאימה במיוחד לחדר שנמצא מעל או ליד חדר שנאים, לכיתות ולמשרדים פתוחים. התוצאה היא מפה שמראה איפה הערכים יורדים, וזה כלי טוב לתכנון: אפשר להחליט איפה למקם עמדות עבודה, איפה מחסן ואיפה חדר ישיבות.</p>
+<p>המגבלה של רשת היא הזמן. מדידה של קומה שלמה לוקחת שעות, והעומס עלול להשתנות בזמן הזה. לכן כדאי למדוד נקודת ייחוס קבועה בתחילת הסקר ובסופו, ולבדוק אם הערך בה השתנה.</p>
+
+<h2 id="logging">רישום רציף</h2>
+<p>במקומות שבהם העומס משתנה, כמו ליד חדר חשמל של בניין משרדים או ליד מעלית, אני מוסיף מכשיר רושם שמודד במשך שעות או ימים. הרישום מראה את דפוס היום: מתי השדה עולה, מתי הוא יורד, ומה הערך בשעות השיא. כך אפשר לקשר בין מדידה נקודתית לבין התמונה המלאה.</p>
+<p>רישום רציף דורש תיאום עם הבניין, כי המכשיר נשאר במקום. צריך לסמן אותו, לוודא שלא יוזז, ולתעד את המיקום המדויק.</p>
+
+<h2 id="calibration">כיול ובדיקת מכשיר</h2>
+<p>מכשיר שלא כויל בזמן הוא מקור לטעות שקשה לזהות. אני מצרף לכל דוח את תעודת הכיול ואת תאריך הכיול האחרון, ובודק את המכשיר בתחילת יום עבודה מול מקור ידוע. כשמשתמשים בשני מכשירים באותו סקר, כדאי למדוד איתם נקודה משותפת אחת כדי לוודא שהם מסכימים.</p>
+
+<h2 id="docs">תיעוד שמאפשר לחזור על המדידה</h2>
+<p>הדוח הטוב ביותר הוא כזה שמודד אחר יכול לשחזר. לכן אני מקפיד על כמה פרטים:</p>
+<ul>
+<li>תאריך, שעה ומשך כל מדידה.</li>
+<li>מיקום מדויק על גבי תוכנית, כולל גובה.</li>
+<li>תיאור העומס החשמלי, ואם אפשר, נתון מחברת הניהול או מהחשמלאי.</li>
+<li>פרטי המכשיר והכיול.</li>
+<li>תמונות של נקודות המדידה ושל המקורות.</li>
+</ul>
+
+<h2 id="limits">מה המדידה לא עונה עליו</h2>
+<p>מדידה מתארת את המצב בזמן נתון. היא לא מנבאת מה יקרה כשתתווסף קומה, כשיוחלף שנאי או כשהעומס יגדל. במקרים כאלה צריך לחבר בין המדידה לבין חישוב או לבין <a href="https://www.gov.il/BlobFolder/policy/iec/he/radiation_non_ionizing_planning_guide_electrical_installations_new_buildings_for_reduction_magnetic_fields_IEC.pdf" rel="noopener">המדריך לתכנון מתקני חשמל בבניינים חדשים</a>. חשוב גם לזכור שהפרשנות של התוצאות מתבצעת מול ההנחיות של המשרד להגנת הסביבה, ולא מול ערכים שמופיעים ברשת.</p>
+<p>למאמר הקודם בנושא, על בניית סקר במשרדים, ראו <a href="../elf-measurement-offices/">שדה מגנטי בתדר נמוך במשרדים</a>.</p>
+
+<h2 id="meaning">מה זה אומר למתכננים ולדיירים</h2>
+<p>למתכננים, הלקח הוא לבקש סקר שמתאים לשאלה. אם השאלה היא איפה למקם חדר חשמל חדש, מדידה נקודתית בבניין הקיים לא תענה עליה, וצריך לשלב חישוב. אם השאלה היא איך מתפזר השדה בקומה מעל חדר שנאים, רשת מדידה תיתן תשובה טובה יותר מכמה נקודות. ואם העומס משתנה מאוד, כדאי להוסיף רישום רציף ולא להסתפק בביקור אחד.</p>
+<p>לדיירים ולוועדי בתים, הלקח הוא לשאול שאלות פשוטות על הדוח: מתי נמדד, באיזו שעה, מה היה העומס, והאם אפשר לראות את נקודות המדידה על תוכנית. דוח שעונה על השאלות האלה הוא דוח שאפשר לסמוך עליו ולהשוות אליו בעתיד. דוח שלא עונה עליהן משאיר מקום לפרשנות.</p>
+<p>ולבסוף, שקיפות. כשמסבירים לדיירים מה נמדד ואיך, השיחה רגועה יותר, גם כשהתוצאות דורשות פעולה.</p>
+<h2 id="faq">שאלות נפוצות</h2>
+<details class="faq-item"><summary>מי רשאי לבצע מדידה של שדה מגנטי?</summary><p>מדידה לצורך דוח רשמי מבוצעת בידי מודד בעל היתר מהמשרד להגנת הסביבה. המשרד מפרסם את <a href="https://www.gov.il/he/service/permit-for-non-ionizing-radiation-measure" rel="noopener">דרך קבלת היתר המדידה</a>.</p></details>
+<details class="faq-item"><summary>האם מדידה אחת מספיקה?</summary><p>לפעמים כן, למשל לבדיקה מהירה של מקור ידוע. כשהעומס החשמלי משתנה לאורך היום, מדידה אחת מתארת רק את הרגע שבו בוצעה, ולכן מוסיפים רישום רציף או מדידה חוזרת.</p></details>
+<details class="faq-item"><summary>למה חשוב לרשום את העומס בזמן המדידה?</summary><p>השדה המגנטי תלוי בזרם שעובר בכבלים. בלי נתון על העומס קשה להשוות בין מדידות או להעריך מה יקרה בשעות השיא.</p></details>
+<details class="faq-item"><summary>האם המאמר הזה מחליף את הנוהל הרשמי?</summary><p>לא. המאמר מתאר ניסיון מעשי. השיטה המחייבת מופיעה בנוהל המדידה של המשרד להגנת הסביבה ובהנחיות שהמשרד מפרסם.</p></details>
+<h2 id="next">רוצים לתכנן סקר מדידה?</h2>
+<p>אפשר לשלוח תוכנית קומה ותוכנית חשמל, ואציע איך לבנות את הסקר ואיזו שיטה מתאימה. ראו גם את <a href="../../expertise/radiation/">תחום הקרינה</a>. טלפון: <a href="tel:+97236022210" dir="ltr">03-6022210</a>, דוא״ל: <a href="mailto:info@razore.co.il">info@razore.co.il</a>.</p>
+</div>
+<aside class="aside" aria-label="מידע נוסף"><div class="box note"><h3>קרינה</h3><p>סקרי שדה מגנטי ותדרי רדיו, מדידות במבנים קיימים וליווי בתכנון חדרי חשמל ומתקנים.</p><p><a href="../../expertise/radiation/">לדף התחום</a></p></div><div class="box"><h3>שאלה על הנושא?</h3><p><a href="../../contact/">פנו אלינו</a> או התקשרו <a href="tel:+97236022210" dir="ltr">03-6022210</a>.</p></div></aside>
+</div>
+</article>
+<section class='section alt'><div class='wrap'><h2>מאמרים נוספים בנושא</h2><ul class='grid g3' role='list'><li class="card art"><a href="../../articles/03-transformer-room-radiation/"><p class="tag">קרינה</p><h3>קרינה מחדר שנאים בבניין: מה בודקים, מול איזה סף ואיך מתנהלים בשקט ובאחריות</h3><p>חדר שנאים בבניין? מה מודדים, מי רשאי למדוד, מה ההנחיה של המשרד להגנת הסביבה לשדה מגנטי, ואיך מתנהלים בשקט ובאחריות מול הנתונים.</p><p class="meta">3 דקות קריאה</p></a></li><li class="card art"><a href="../../articles/10-transformer-room-survey-stations/"><p class="tag">קרינה</p><h3>סקר קרינה לחדר שנאים: התחנות מהזמנה ועד דוח, ומה הלקוח צריך להכין</h3><p>איך נראה סקר קרינה לחדר שנאים בפועל: שלבי העבודה, המסמכים שהלקוח מכין, מה בודקים בשטח ואיך הסקר חוסך עיכובים בהיתר ובטופס 4.</p><p class="meta">4 דקות קריאה</p></a></li><li class="card art"><a href="../../articles/11-cellular-antenna-survey/"><p class="tag">קרינה</p><h3>סקר קרינה לאנטנה סלולרית: מה בודקים, מי מאשר ומה כדאי לדעת לפני ההתקנה</h3><p>מדריך לסקר קרינה ממתקן שידור סלולרי: היתר הקמה, היתר הפעלה, מה נמדד, מה מכינים ואיך מדידה מסודרת עונה לדיירים ולוועדה.</p><p class="meta">3 דקות קריאה</p></a></li></ul></div></section>
+</main>
+<footer class="site-footer">
+ <div class="wrap ft">
+  <div>
+   <p class="ft-name">ד״ר לירן רז</p>
+   <p>מנכ״ל <a href="https://www.razore.co.il/" rel="noopener">רזאור הנדסה וייעוץ בע״מ</a> ו<a href="https://vital-harari.co.il/" rel="noopener">קבוצת ויטל הררי</a></p>
+   <address>ז׳בוטינסקי 61, ב.ס.ר סיטי C, קומה 23, פתח תקווה<br>טלפון: <a href="tel:+97236022210" dir="ltr">03-6022210</a><br>דוא״ל: <a href="mailto:info@razore.co.il" dir="ltr">info@razore.co.il</a></address>
+  </div>
+  <div>
+   <p class="ft-h">באתר</p>
+   <ul><li><a href="../../expertise/">תחומי מומחיות</a></li><li><a href="../../expert-witness/">חוות דעת מומחה</a></li><li><a href="../../research/">מחקר ופרסומים</a></li><li><a href="../../articles/">מאמרים</a></li><li><a href="../../media/">בתקשורת ובהרצאות</a></li><li><a href="../../sitemap/">מפת אתר</a></li></ul>
+  </div>
+  <div>
+   <p class="ft-h">מידע משפטי</p>
+   <ul><li><a href="../../accessibility/">הצהרת נגישות</a></li><li><a href="../../privacy/">מדיניות פרטיות</a></li><li><a data-rg-link href="../../gallery/">גלריית הדמיות</a></li><li><a href="../../terms/">תנאי שימוש</a></li><li><a href="../../en/" lang="en">English</a></li></ul>
+  </div>
+ </div>
+ <div class="wrap ft-bottom"><p>© 2026 רזאור הנדסה וייעוץ בע״מ. האתר אינו משתמש בעוגיות ובכלי מעקב.</p></div>
+</footer>
+<script src="../../assets/js/site.js?v=20261212q" defer></script>
+<script src="../../a11y-widget.js" defer data-statement="../../accessibility/"></script>
+</body>
+</html>
